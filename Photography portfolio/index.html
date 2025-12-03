@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chhaya Chitr Studio - Photography Portfolio Ghaziabad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>Chhaya Chitr Studio</h1>
+            <ul>
+                <li><a href="#portfolio">Gallery</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#discount">Discount Check</a></li>
+                <li><a href="#booking">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="hero" class="hero-section">
+            <h2>Crafting Visual Stories from Ghaziabad to the World.</h2>
+            <p>Your moments, beautifully captured. Specializing in Portraits and Events across Uttar Pradesh.</p>
+            <a href="#booking" class="cta-button">See Pricing & Book</a>
+        </section>
+
+        <hr>
+
+        <section id="categories">
+            <h2>Explore Our Categories</h2>
+            <div class="category-list">
+                <a href="#portraits" class="category-link">Portraits (Ghaziabad)</a>
+                <a href="#events" class="category-link">Weddings & Events</a>
+                <a href="#nature" class="category-link">Nature & Street</a>
+            </div>
+        </section>
+        
+        <section id="portraits" class="gallery-section">
+            <h3>Portraits Collection</h3>
+            <div class="photo-grid">
+                <img src="https://media.macphun.com/img/uploads/macphun/blog/3108/MasterIndoorPortraitPhotographyPro-LevelTips.jpg?q=75&w=1710&h=906&resize=cover" alt="Elegant indoor portrait" data-caption="Studio Portrait: Soft lighting, elegant style">
+                <img src="https://media.greatbigphotographyworld.com/wp-content/uploads/2023/03/outdoor-portrait.jpg" alt="Candid outdoor portrait" data-caption="Candid Outdoor Shoot: Vibrant colors">
+                <img src="https://cdn0.weddingwire.in/article/1134/3_2/1280/jpg/124311-sangeet-games-the-wedding-reels.jpeg" alt="Traditional Indian portrait" data-caption="Traditional Portrait: Focus on attire and jewelry">
+            </div>
+        </section>
+
+        <section id="events" class="gallery-section">
+            <h3>Landscape and tourist places collection</h3>
+            <div class="photo-grid">
+                <img src="https://cdn.wallpapersafari.com/81/64/6o3WkH.jpg" alt="Wedding couple shot" data-caption="Candid Wedding Shot: Bride and Groom">
+                <img src="https://st2.depositphotos.com/1595144/11846/i/450/depositphotos_118467866-stock-photo-cologne-cathedral-against-the-sky.jpg" alt="Birthday party celebration" data-caption="Corporate Event: Stage and audience">
+                <img src="https://www.keralatourism.org/_next/image/?url=http%3A%2F%2F127.0.0.1%2Fktadmin%2Fimg%2Fpages%2Flarge-desktop%2Fplaces-of-interest-1714050979_4abaf0adf688ab174185.webp&w=3840&q=75" alt="Sangeet ceremony photo" data-caption="Festive Event: Sangeet ceremony lights">
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="discount">
+            <h2>**Birthday & Special Occasion Discount!**</h2>
+            <p>If your event falls on your birthday, or a major festival, you get **₹ 2,000 off!**</p>
+            
+            <div class="discount-checker">
+                <label for="event-date">Enter Your Event Date:</label>
+                <input type="date" id="event-date" required>
+                <button id="check-discount-button">Check Discount</button>
+                <p id="discount-result" class="feedback-message"></p>
+                <p class="note">**Discount only applies for bookings above ₹ 8,000.**</p>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="booking">
+            <h2>Book Your Session Today</h2>
+            <p class="pricing-info">
+                **Portrait Session (3 Hours):** **₹ 9,500** (Includes 15 edited images, Ghaziabad location)
+            </p>
+            <form id="booking-form" class="booking-form">
+                <label for="b-name">Your Full Name:</label>
+                <input type="text" id="b-name" required>
+
+                <label for="b-service">Service Required:</label>
+                <select id="b-service" required>
+                    <option value="">-- Select Service --</option>
+                    <option value="Portrait">Standard Portrait (₹ 9,500)</option>
+                    <option value="Event">Event Photography (Quote Required)</option>
+                    <option value="Prints">Prints/Custom Order</option>
+                </select>
+
+                <label for="b-date">Preferred Date:</label>
+                <input type="date" id="b-date" required>
+
+                <button type="submit">Send Booking Request</button>
+                <p id="booking-message" class="feedback-message"></p>
+            </form>
+        </section>
+        
+        <div id="lightbox-modal" class="modal">
+            <span class="close-button">&times;</span>
+            <img class="modal-content" id="modal-image">
+            <div id="caption"></div>
+        </div>
+
+    </main>
+
+    <footer id="contact">
+        <p>&copy; 2025 Chhaya Chitr Studio | Based in Ghaziabad, UP.</p>
+        <p>Email: book@chhayachitr.in | Phone: +91 99887 76655</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
